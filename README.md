@@ -92,6 +92,7 @@ Business Analyst | Data Analytics | Business Intelligence
 
 <img width="1407" height="802" alt="image" src="https://github.com/user-attachments/assets/d507b536-ad95-4709-ab28-5cc8fbd4c1a3" />
 
+---
 
 <img width="1428" height="802" alt="image" src="https://github.com/user-attachments/assets/7a02dec0-c1cd-493e-962c-87ed9e6bdc87" />
 
